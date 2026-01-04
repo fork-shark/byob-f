@@ -6,7 +6,7 @@ permissions:
 
 on:
   schedule:
-    - cron: "0 3 */365 * *"
+    - cron: "0 3 1 1 *"   # Jan 1 every year
   workflow_dispatch:
 
 jobs:
